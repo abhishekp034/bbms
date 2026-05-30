@@ -1,0 +1,10 @@
+com\bloodbank\controller\StockController.class
+com\bloodbank\model\User.class
+com\bloodbank\BloodBankApplication.class
+com\bloodbank\repository\UserRepository.class
+com\bloodbank\model\BloodStock.class
+com\bloodbank\controller\AuthController.class
+com\bloodbank\repository\BloodRequestRepository.class
+com\bloodbank\repository\BloodStockRepository.class
+com\bloodbank\model\BloodRequest.class
+com\bloodbank\controller\RequestController.class
